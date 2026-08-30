@@ -50,29 +50,3 @@ No build tools or installs needed — it's static HTML/CSS/JS.
    # then visit http://localhost:8000
    ```
 3. Type a GitHub username into the search bar and hit Enter.
-
-## Deploying (required for submission)
-
-**Vercel:**
-1. Push this repo to your own GitHub account.
-2. Go to [vercel.com](https://vercel.com) → **Add New Project** → import the repo.
-3. Framework preset: **Other** (no build command needed, no output directory needed).
-4. Deploy. Copy the live URL into the top of this README.
-
-**Netlify (alternative):**
-1. Go to [app.netlify.com](https://app.netlify.com) → **Add new site** → **Deploy manually**.
-2. Drag and drop the project folder, or connect the GitHub repo directly.
-3. Deploy. Copy the live URL into the top of this README.
-
-## Notes on the GitHub API
-
-- Unauthenticated requests are rate-limited to 60/hour per IP by GitHub. If you
-  hit the limit while testing, the app shows a clear message rather than failing silently.
-- No API key or authentication is required for the endpoints this app uses
-  (`/users/{username}` and `/users/{username}/repos`).
-
-## Possible next steps (bonus ideas)
-
-- Cache recent searches in memory to reduce repeat API calls
-- Add a small chart of the user's top languages across repos
-- Add pagination to browse beyond the 5 most recent repos
