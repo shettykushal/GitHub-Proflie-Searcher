@@ -1,6 +1,3 @@
-/* ============================================================
-   Design tokens — clean dark UI, single confident accent
-   ============================================================ */
 :root {
   --bg: #09090b;
   --surface: #141417;
@@ -46,9 +43,6 @@ body {
   padding: 88px 24px 48px;
 }
 
-/* ============================================================
-   Hero
-   ============================================================ */
 .hero { margin-bottom: 32px; }
 
 .hero__eyebrow {
@@ -75,9 +69,6 @@ body {
   margin: 0;
 }
 
-/* ============================================================
-   Search
-   ============================================================ */
 .search {
   display: flex;
   align-items: center;
@@ -137,9 +128,6 @@ body {
   outline-offset: 2px;
 }
 
-/* ============================================================
-   Result area
-   ============================================================ */
 .result-area { margin-top: 22px; min-height: 40px; }
 
 .hint {
@@ -160,9 +148,9 @@ body {
   padding: 2px 1px;
   font-family: inherit;
 }
+
 .hint__chip:hover { color: var(--text-primary); }
 
-/* --- loading state --- */
 .loading {
   display: flex;
   align-items: center;
@@ -183,7 +171,6 @@ body {
 
 @keyframes spin { to { transform: rotate(360deg); } }
 
-/* --- error state --- */
 .error-box {
   border: 1px solid rgba(248, 113, 113, 0.28);
   background: var(--error-soft);
@@ -193,11 +180,12 @@ body {
   color: #fca5a5;
   margin-top: 4px;
 }
-.error-box strong { color: var(--error); font-weight: 600; }
 
-/* ============================================================
-   Profile card
-   ============================================================ */
+.error-box strong {
+  color: var(--error);
+  font-weight: 600;
+}
+
 .profile {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -239,6 +227,7 @@ body {
   font-size: 13.5px;
   text-decoration: none;
 }
+
 .profile__login:hover { color: var(--accent); }
 
 .profile__bio {
@@ -261,6 +250,7 @@ body {
   padding: 14px 20px;
   border-right: 1px solid var(--border-soft);
 }
+
 .stat:last-child { border-right: none; }
 
 .stat__value {
@@ -288,7 +278,6 @@ body {
   color: var(--text-tertiary);
 }
 
-/* --- repo list --- */
 .repos { padding: 4px 24px 22px; }
 
 .repos__label {
@@ -308,7 +297,9 @@ body {
   border-top: 1px solid var(--border-soft);
   transition: opacity 0.12s ease;
 }
+
 .repo-row:first-of-type { border-top: none; }
+
 .repo-row:hover .repo-row__name { color: var(--accent); }
 
 .repo-row__top {
@@ -366,9 +357,6 @@ body {
   padding: 12px 4px;
 }
 
-/* ============================================================
-   Footer
-   ============================================================ */
 .footer {
   text-align: center;
   font-size: 12px;
@@ -376,18 +364,12 @@ body {
   padding: 20px 0 40px;
 }
 
-/* ============================================================
-   Responsive
-   ============================================================ */
 @media (max-width: 480px) {
   .wrap { padding: 56px 18px 32px; }
   .profile__main { flex-direction: column; }
   .stat { min-width: 45%; }
 }
 
-/* ============================================================
-   Reduced motion
-   ============================================================ */
 @media (prefers-reduced-motion: reduce) {
   .spinner, .profile { animation: none; }
 }
